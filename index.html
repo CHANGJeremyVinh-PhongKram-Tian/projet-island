@@ -7,23 +7,34 @@
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="font-sans text-gray-800">
+  <nav class="fixed top-6 left-1/2 -translate-x-1/2 bg-white/90 backdrop-blur shadow-lg rounded-xl z-50">
+  <div class="flex gap-8 px-8 py-4">
+    <a href="#destinations" class="hover:text-blue-600">Destinations</a>
+    <a href="#activites" class="hover:text-blue-600">Activités</a>
+    <a href="#qui-sommes-nous" class="hover:text-blue-600">Qui sommes-nous ?</a>
+    <a href="#contact" class="hover:text-blue-600">Contact</a>
+  </div>
+</nav>
 
+  <header class="relative h-screen text-white">
+  <img src="asset/images/Mountain.jpg" class="absolute w-full h-full object-cover">
 
-  <header class="bg-cover bg-center h-96 text-white" style="background-image: url('asset/images/Mountain.jpg');">
-    <div class=" h-full flex items-center justify-center">
-      <h1 class="text-4xl font-bold">Voyages d'aventure</h1>
-    </div>
-  </header>
+  <div class="absolute inset-0 bg-black/40"></div>
 
+  <div class="relative h-full flex flex-col items-center justify-center text-center">
+    <h1 class="text-5xl md:text-6xl font-bold mb-6">
+      Voyages d'aventure
+    </h1>
 
-  <nav class="bg-white shadow">
-    <div class="container mx-auto p-4 flex justify-around">
-      <a href="#destinations" class="hover:text-blue-600">Destinations</a>
-      <a href="#activites" class="hover:text-blue-600">Activités</a>
-      <a href="#qui-sommes-nous" class="hover:text-blue-600">Qui sommes-nous ?</a>
-      <a href="#contact" class="hover:text-blue-600">Contact</a>
-    </div>
-  </nav>
+    <p class="mb-6 text-lg max-w-xl">
+      Explorez les paysages les plus sauvages de la planète.
+    </p>
+
+    <button class="bg-white text-black px-6 py-3 font-semibold hover:bg-gray-200">
+      Découvrir
+    </button>
+  </div>
+</header>
 
 
   <section id="destinations" class="container mx-auto py-8">
@@ -33,6 +44,7 @@
         
         <div class="p-4">
           <h3 class="text-xl font-semibold">Alaska</h3>
+          <img src="asset/images/alaska.jpeg" class="w-full h-48 object-cover rounded">
           <p class="text-gray-600">Aventure en terre sauvage.</p>
         </div>
       </div>
@@ -40,6 +52,7 @@
        
         <div class="p-4">
           <h3 class="text-xl font-semibold">Islande</h3>
+          <img src="asset/images/islande.jpg" class="w-full h-48 object-cover rounded">
           <p class="text-gray-600">Paysages incroyables.</p>
         </div>
       </div>
@@ -47,23 +60,136 @@
         
         <div class="p-4">
           <h3 class="text-xl font-semibold">Groenland</h3>
+          <img src="asset/images/groenland.jpg" class="w-full h-48 object-cover rounded">
           <p class="text-gray-600">Nature immaculée.</p>
         </div>
       </div>
     </div>
   </section>
+  <section class="relative h-screen w-full overflow-hidden">
 
-  <!-- À propos -->
+  <img src="asset/images/dernier plan.jpg"
+       class="absolute top-0 left-0 w-full h-full object-cover z-10">
+  <h2 class="absolute top-16 left-1/2 -translate-x-1/2 
+           text-4xl sm:text-5xl md:text-6xl lg:text-8xl 
+           font-extrabold text-white drop-shadow-xl z-20">
+  66° Nord
+</h2>
+  <img src="asset/images/premier_plan.png"
+       class="absolute top-0 left-0 w-full h-full object-cover z-30">
+
+   <p class="absolute bottom-8 left-1/2 -translate-x-1/2 
+            text-2xl sm:text-3xl md:text-4xl font-bold 
+            text-white bg-black/30 px-6 py-3 rounded-lg 
+            drop-shadow-xl z-40">
+    Explorez les contrées les plus sauvages du monde
+  </p>
+
+</section>
+
+<section id="actus" class="container mx-auto py-16 px-4">
+  <h2 class="text-3xl font-bold text-center mb-8">Actualités</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6 h-[400px]">
+
+    <div class="relative col-span-1 md:col-span-1 bg-gray-200 overflow-hidden rounded-lg">
+      <img src="asset/images/chien.png" class="absolute w-full h-full object-cover">
+      <div class="absolute inset-0 bg-black/30"></div>
+      <h3 class="absolute bottom-4 left-4 text-white text-2xl font-bold drop-shadow-lg">
+        Grand Événement
+      </h3>
+    </div>
+
+    <div class="grid grid-rows-2 gap-6 col-span-1 md:col-span-2 h-full">
+
+      <div class="relative rounded-lg overflow-hidden">
+        <img src="asset/images/lac.jpg" class="absolute w-full h-full object-cover brightness-50">
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-bold drop-shadow-lg">
+          Actualité 1
+        </h3>
+      </div>
+
+      <div class="relative rounded-lg overflow-hidden">
+        <img src="asset/images/actu.jpeg" class="absolute w-full h-full object-cover brightness-50">
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-bold drop-shadow-lg">
+          Actualité 2
+        </h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
   <section id="qui-sommes-nous" class="bg-gray-100 py-8">
     <div class="container mx-auto text-center">
       <h2 class="text-3xl font-bold mb-4">Qui sommes-nous ?</h2>
       <p class="max-w-3xl mx-auto text-gray-700">
-        Nous créons des voyages authentiques pour les amateurs d’aventure. Nos experts locaux assurent des expériences inoubliables.
+        66° Nord rejoint les équipes d'Atalante, spécialiste du voyage à pied. Nous avons décidé de réunir nos savoir-faire pour vous offrir le meilleur du voyage d'aventure, du cercle polaire aux confins du monde. L'aventure continue désormais sous les couleurs d'Atalante, en combinant l'expertise polaire de 66° Nord et l'expérience d'Atalante dans l'aventure à pied. Vos voyages dans les terres polaires restent conçus et organisés par les mêmes équipes spécialistes du Grand Nord.
+
+Nos équipes, des conseillers voyages aux guides locaux, restent les mêmes. L'aventure continue sur Atalante. Ensemble partageons l'esprit trek ! 
       </p>
     </div>
   </section>
+  <section id="avis" class="bg-gray-100 py-16">
 
-  <!-- Footer -->
+  <div class="max-w-6xl mx-auto px-6">
+
+    <h2 class="text-3xl font-bold text-center mb-12">
+      Avis de nos voyageurs
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <div class="bg-white p-6 rounded-xl shadow">
+        <p class="text-gray-600 mb-4">
+          "Une expérience incroyable en Islande. Les paysages étaient
+          magnifiques et l'organisation parfaite."
+        </p>
+
+        <div class="font-semibold">
+          Marie Dupont
+        </div>
+
+        <div class="text-yellow-400">
+          ★★★★★
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow">
+        <p class="text-gray-600 mb-4">
+          "Le voyage en Alaska était exceptionnel. Les guides étaient
+          passionnés et très professionnels."
+        </p>
+
+        <div class="font-semibold">
+          Lucas Martin
+        </div>
+
+        <div class="text-yellow-400">
+          ★★★★★
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-xl shadow">
+        <p class="text-gray-600 mb-4">
+          "Une aventure unique au Groenland. Je recommande vivement
+          cette agence pour les amoureux de nature."
+        </p>
+
+        <div class="font-semibold">
+          Sophie Bernard
+        </div>
+
+        <div class="text-yellow-400">
+          ★★★★★
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
   <footer class="bg-gray-800 text-white p-4 text-center">
     © 2026 66° Nord. Tous droits réservés.
   </footer>
